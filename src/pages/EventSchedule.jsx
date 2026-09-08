@@ -1,7 +1,7 @@
 import React from "react";
 import EventSchedule from "../components/EventSchedule";
 import { banner_style } from "../Styles/styles";
-import Sche from "../assets/Images1/Sche.webp";
+import Sche from "../assets/Images1/Sche_new.png";
 
 const Schedule = () => {
   return (
@@ -17,7 +17,7 @@ const Schedule = () => {
         }}
       >
         <h1 className="text-white text-3xl sm:text-5xl md:text-6xl font-bold px-4">
-NURSELEAD - 2026
+NURSELEAD - 2027
         </h1>
       </div>
 

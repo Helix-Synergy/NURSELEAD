@@ -10,22 +10,22 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is NURSELEAD-2026?",
+    question: "What is NURSELEAD-2027?",
     answer:
-      "NURSELEAD-2026, officially titled the “Nursing Leadership & Workforce Excellence Congress”, is a premier international healthcare conference organized by Helix Conferences. The congress brings together global nursing leaders, healthcare executives, educators, policymakers, and workforce strategists to advance nursing leadership, workforce excellence, innovation, and patient-centered care.",
+      "NURSELEAD-2027, officially titled the “Nursing Leadership & Workforce Excellence Congress”, is a premier international healthcare conference organized by Helix Conferences. The congress brings together global nursing leaders, healthcare executives, educators, policymakers, and workforce strategists to advance nursing leadership, workforce excellence, innovation, and patient-centered care.",
   },
   {
-    question: "When and where will NURSELEAD-2026 take place?",
+    question: "When and where will NURSELEAD-2027 take place?",
     answer:
-      "NURSELEAD-2026 will be held on November 19–20, 2026, in Dubai, UAE.",
+      "NURSELEAD-2027 will be held on August 23-24, 2027, in Dubai, UAE.",
   },
   {
-    question: "What are the key highlights of NURSELEAD-2026?",
+    question: "What are the key highlights of NURSELEAD-2027?",
     answer:
       "Keynote addresses by global nursing leaders, leadership development workshops, workforce optimization sessions, clinical education forums, panel discussions, best-practice case studies, professional networking, and leadership excellence awards.",
   },
   {
-    question: "What topics and tracks are covered at NURSELEAD-2026?",
+    question: "What topics and tracks are covered at NURSELEAD-2027?",
     answer: (
       <>
         Explore the complete list of conference tracks here:{" "}
@@ -35,7 +35,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          NURSELEAD-2026 Tracks
+          NURSELEAD-2027 Tracks
         </a>
         .
       </>
@@ -87,14 +87,14 @@ export const faqData = [
       "Standard presentation slots are typically 15–20 minutes, including Q&A. Final presentation guidelines will be shared upon acceptance.",
   },
   {
-    question: "Who should attend NURSELEAD-2026?",
+    question: "Who should attend NURSELEAD-2027?",
     answer:
       "Nursing leaders, nurse managers, clinical educators, healthcare administrators, workforce planners, policy makers, researchers, hospital executives, and healthcare professionals involved in leadership and workforce development.",
   },
   {
     question: "How many participants are expected?",
     answer:
-      "NURSELEAD-2026 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
+      "NURSELEAD-2027 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
   },
   {
     question: "Can I submit multiple abstracts?",
