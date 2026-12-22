@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will NURSELEAD-2027 take place?",
     answer:
-      "NURSELEAD-2027 will be held on November 19–20, 2027, in Dubai, UAE",
+      "NURSELEAD-2027 will be held on August 23–24, 2027, in Dubai, UAE",
   },
   {
     question: "What are the key highlights of NURSELEAD-2027?",
