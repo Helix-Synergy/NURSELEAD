@@ -50,7 +50,7 @@ const FlipClock = () => {
   }, []);
 
   // Set countdown to August 7 of the current year
-  const targetDate = new Date(2027, 7, 23); 
+  const targetDate = new Date(2027, 10, 19); 
 
   return (
     <div className="md:w-full md:p-2 rounded-xl flex items-center justify-center">
