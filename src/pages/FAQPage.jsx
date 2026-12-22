@@ -12,7 +12,7 @@ export const faqData = [
   {
     question: "What is NURSELEAD-2027?",
     answer:
-      "NURSELEAD-2027, officially titled the “Nursing Leadership & Workforce Excellence Congress”, is a premier international healthcare conference organized by Helix Conferences. The congress brings together global nursing leaders, healthcare executives, educators, policymakers, and workforce strategists to advance nursing leadership, workforce excellence, innovation, and patient-centered care.",
+      "NURSELEAD-2027, officially titled the “Nursing Leadership & Workforce Excellence Summit”, is a premier international healthcare conference organized by Helix Conferences. The congress brings together global nursing leaders, healthcare executives, educators, policymakers, and workforce strategists to advance nursing leadership, workforce excellence, innovation, and patient-centered care.",
   },
   {
     question: "When and where will NURSELEAD-2027 take place?",
